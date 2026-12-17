@@ -1,0 +1,27 @@
+{
+  "name": "キジュツサイテン｜記述問題の採点基準合わせ",
+  "short_name": "キジュツサイテン",
+  "description": "記述問題ごとに採点の観点（例：式を立てている／答えが正しい／理由を説明している）と段階（0・1・2点など）と説明を作ります。各段階の「アンカー答案」（典型的な答えとその点）を登録すると採点中に横に出ます。採点合わせでは、同じサンプル答案を複",
+  "id": "/kijutsu-saiten/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be123c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
